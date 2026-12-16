@@ -1,24 +1,5 @@
 {
-  "mentors": [
-    {
-      "name": "Eduardo V",
-      "schedulingUrl": "https://calendly.com/eduardo-ctd/coffee-chat"
-    },
-    {
-      "name": "Marina N",
-      "schedulingUrl": "https://calendly.com/marin-nosova/30min"
-    },
-    {
-      "name": "Matthew D",
-      "schedulingUrl": "https://calendly.com/matthew-ctd/1-1-mentor-session"
-    },
-    {
-      "name": "Saverio N",
-      "schedulingUrl": "https://calendly.com/saverio-ctd/1-1-mentor-session"
-    }
-  ],
-  "groupSessionLink": [
-    "https://codethedream.slack.com/docs/T07EHJ738/F0C2RBJ48CR?focus_section_id=temp:C:eMA95da58a2a6d84a69af7acd36e"
-  ],
-  "generatedAt": "2026-12-15T14:18:58.030Z"
+  "mentors": [],
+  "groupSessionLink": "",
+  "generatedAt": "2026-12-16T07:06:38.069Z"
 }
